@@ -1,0 +1,6 @@
+pygame>=2.6
+pytest>=7
+
+# Optional, for plotting tune.py output:
+# matplotlib
+# pandas
